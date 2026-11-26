@@ -4,7 +4,7 @@
 2. In Git Bash or PowerShell:
 ```bash
 cd ~/Downloads/Research/ai-research-journey
-git remote add origin https://github.com/<your-username>/ai-research-journey.git
+git remote add origin https://github.com/manojhunasimarad-philips/ai-research-journey.git
 git branch -M main
 git push -u origin main
 ```
