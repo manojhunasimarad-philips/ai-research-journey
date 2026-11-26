@@ -1,6 +1,6 @@
 # My Paper-Reading Process
 
-**Version:** v0.1 · **Test paper:** NVFlare (2210.13291)
+**Version:** v0.2 · **Test paper:** NVFlare (2210.13291)
 **How this file works:** we design one step at a time, run it on a real paper, then review it. Each step is written down only after it has been tested. Every change is logged in the changelog at the bottom.
 
 ---
@@ -11,7 +11,26 @@
 
 **The golden rule:** collect *metadata and context only*. **Do not read anyone else's summary** (Semantic Scholar TLDRs, AI summaries, blog posts) before your own Pass 1. If you do, you'll anchor on their interpretation, and your Pass 1 stops being a test of you.
 
-### Tools: which one answers which question
+### 0.1 Identify the paper from zero (the "venue detective")
+Assume you know nothing. Collect **evidence**, strongest source last, and record each piece in the recon file's evidence table.
+
+| # | Where to look | What it can tell you | How to read it |
+|---|---|---|---|
+| 1 | **The PDF itself**: page 1 header, footer, left margin, footnotes | arXiv stamp, conference/workshop name, copyright line, the style template | An arXiv stamp in the margin looks like `arXiv:XXXX.XXXXXvN [category] date`. A real venue usually prints its name in the header or footer, or says "Published as a conference paper at...". **No venue printed = no evidence of peer review yet.** |
+| 2 | **The arXiv ID** | When it was *first* submitted | `YYMM.NNNNN`: the first 4 digits are year and month. `vN` is the version number. |
+| 3 | **arXiv abstract page** (`arxiv.org/abs/<ID>`) | Submission history (all versions and dates), the **Comments** field, the **Journal-ref** field | Authors often write "Accepted at ..." in Comments. An empty Comments field is also information. |
+| 4 | **Google Scholar**: search the exact title | The green line under the result (venue, year). "All N versions". "Cite" → BibTeX | In the BibTeX, `@inproceedings{... booktitle=}` = conference/workshop and `@article{... journal=}` = journal. `journal={arXiv preprint}` = not published. |
+| 5 | **DBLP** (`dblp.org`): search the title | The authoritative computer-science bibliography | It lists each published version separately, with links. |
+| 6 | **The venue's own site / OpenReview / the code repo's "Citation" section** | Final confirmation | A workshop's accepted-papers page, or the BibTeX the authors themselves recommend. |
+
+**Decision rules**
+- Two independent sources must agree before a venue counts as verified.
+- Workshop ≠ main conference. Mark a workshop with `W` (e.g. `ICMLW`). Workshops are usually lighter peer review.
+- If the paper appeared in several places, record all of them and use the most archival one (journal > main conference > workshop > arXiv) in the filename.
+- If nothing is found, the venue is `arXiv`. That's a valid answer, and it means *not peer-reviewed*.
+- **No final filename until the venue is verified.** Until then, use `UNVERIFIED_<Author>_<Title>`.
+
+### 0.2 Context tools: which one answers which question
 
 | Question | Best tool | What to look at |
 |---|---|---|
@@ -52,3 +71,4 @@ _Not yet designed._
 | Version | Date | Change | Why (what I learned from which paper) |
 |---|---|---|---|
 | v0.1 | 2026-11-26 | Added Step 0: Reconnaissance | Wanted context before reading NVFlare cold |
+| v0.2 | 2026-11-26 | Added 0.1 "venue detective" evidence ladder and the UNVERIFIED filename rule | **Found by me:** the NVFlare files had been named with an assumed venue instead of one derived from evidence. The process must work from zero knowledge. |

@@ -1,5 +1,5 @@
 # Paper: NVIDIA FLARE: Federated Learning from Simulation to Real-World
-**Authors:** Roth, Cheng, Wen, et al. (NVIDIA) · **Venue:** arXiv 2210.13291 (verify workshop venue yourself) · **Year:** 2022 · **Link:** https://arxiv.org/abs/2210.13291
+**Authors:** Roth, Cheng, Wen, et al. (NVIDIA) · **Venue:** TBD (find in Step 0) · **Year:** TBD · **Link:** https://arxiv.org/abs/2210.13291
 **Track:** 01 Federated Learning · **Paper type:** systems / SDK
 **Why I'm reading it (before opening):**
 **Date started:** 2026-11-26 · **Passes completed:** 0

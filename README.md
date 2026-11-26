@@ -49,7 +49,7 @@ ai-research-journey/
 
 The current, tested version lives in [PROCESS.md](PROCESS.md). Summary:
 
-0. Step 0 Recon (15 min): version, venue, impact, neighbours, then decide how deep to read.
+0. Step 0 Recon (15 min): identify the paper from evidence (venue detective), then impact, impact, neighbours, then decide how deep to read.
 
 1. Pass 1 (20 min): triage, then log it in the tracker.
 2. Pass 2 (1-2 h): comprehension, then write `papers/<track>/<name>_Notes.md`.
