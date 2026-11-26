@@ -1,17 +1,66 @@
 # My Paper-Reading Process
 
-**Version:** v0.2 · **Test paper:** NVFlare (2210.13291)
+**Version:** v0.3 · **Test case:** new topic *Federated Learning*, starting from the tool name "FLARE"
 **How this file works:** we design one step at a time, run it on a real paper, then review it. Each step is written down only after it has been tested. Every change is logged in the changelog at the bottom.
 
 ---
 
-## Step 0: Reconnaissance (before reading) · 15 min timebox
+## Step 0: Discovery (from a topic or a name to the right papers) · 30-45 min timebox
+
+**Why this step exists:** in real life nobody hands you the PDF. You hear a topic ("federated learning") or a name ("FLARE") and have to find the right sources yourself, and decide *which to read first*. Reading a tool paper before you understand the field is like reading a car manual before you know what driving is.
+
+**Golden rule:** keep a **search log**. Every query, every tool, what came back, and whether it helped. Researchers who write systematic reviews do this. It makes your search repeatable and shows you which tools actually work for you.
+
+### 0.1 Write down your starting point (before any search)
+- What do I already believe about the topic? (Even 3 keywords count.)
+- What do I know about the name I heard?
+- **Purpose:** why do I want this, and what should I be able to do at the end?
+
+### 0.2 Disambiguate the name
+Short names collide all the time in ML. Search the bare name first, then the name plus the topic. Record **every** different thing that name refers to. Only then fix on the right one.
+
+### 0.3 Go from the tool to its primary source
+For a software tool, the authors' own channels are the most reliable:
+**official website / docs → GitHub repo → its README "Citation" or "Publications" section → the paper.**
+The paper you find this way is the *canonical* one. A paper about the tool written by someone else is a secondary source.
+
+### 0.4 Map the field before reading the tool paper
+Find three kinds of papers about the topic:
+
+| Kind | Why | How to find it |
+|---|---|---|
+| **Survey** (1-2) | Gives you the map: vocabulary, sub-problems, who's who | Google Scholar: `<topic> survey` or `<topic> open problems`, then look at the "Cited by" counts |
+| **Seminal paper** (1) | The paper that started or named the field | Look at what *every* survey cites in its first paragraph. Follow the citations backwards. |
+| **Target paper** (the tool) | The thing you actually came for | From 0.3 |
+
+### 0.5 Decide the reading order
+Write down which one you'll read first and why. (Hint: read the map before the territory.)
+
+### 0.6 Get the files legally and log them
+- Download from arXiv or the authors' pages (open access).
+- Name each file `UNVERIFIED_<FirstAuthor>_<ShortTitle>.pdf` until Step 1 verifies its venue.
+- Add a row per paper to the Library sheet (Status = To Read).
+
+### Output
+`papers/<track>/00_TOPIC_Discovery.md` (from `templates/step0_discovery.md`). Commit: `paper: <topic> step 0 discovery`
+
+### Done when
+- [ ] Starting point written *before* searching
+- [ ] All meanings of the name listed, and the right one identified with evidence
+- [ ] Canonical source for the tool found via its official channel
+- [ ] 1-2 surveys, 1 seminal paper and the target paper identified
+- [ ] Reading order decided, with a reason
+- [ ] Search log filled in, with at least one "this didn't work" entry
+
+---
+
+## Step 1: Reconnaissance (before reading) · 15 min timebox
 
 **Why this step exists:** experienced researchers rarely open a PDF cold. They first spend a few minutes on *context*: is this the right version, who cares about it, what is it next to, and how deeply should I read it? This decides how much time the paper deserves.
 
 **The golden rule:** collect *metadata and context only*. **Do not read anyone else's summary** (Semantic Scholar TLDRs, AI summaries, blog posts) before your own Pass 1. If you do, you'll anchor on their interpretation, and your Pass 1 stops being a test of you.
 
-### 0.1 Identify the paper from zero (the "venue detective")
+### 1.1 Identify the paper from zero (the "venue detective")
 Assume you know nothing. Collect **evidence**, strongest source last, and record each piece in the recon file's evidence table.
 
 | # | Where to look | What it can tell you | How to read it |
@@ -30,7 +79,7 @@ Assume you know nothing. Collect **evidence**, strongest source last, and record
 - If nothing is found, the venue is `arXiv`. That's a valid answer, and it means *not peer-reviewed*.
 - **No final filename until the venue is verified.** Until then, use `UNVERIFIED_<Author>_<Title>`.
 
-### 0.2 Context tools: which one answers which question
+### 1.2 Context tools: which one answers which question
 
 | Question | Best tool | What to look at |
 |---|---|---|
@@ -42,8 +91,8 @@ Assume you know nothing. Collect **evidence**, strongest source last, and record
 | What does the literature say about a *question*? | **Consensus / Elicit** (AI) | Best for evidence questions ("does FL hurt accuracy on non-IID data?"). Not useful for understanding one specific paper. Use for discovery only, and log it. |
 
 ### Output
-Fill in `templates/step0_recon.md` → save as `papers/<track>/<PaperName>_Recon.md` → commit:
-`paper: <name> step 0 recon`
+Fill in `templates/step1_recon.md` → save as `papers/<track>/<PaperName>_Recon.md` → commit:
+`paper: <name> step 1 recon`
 
 ### Done when
 - [ ] You know the exact version you're reading and its venue
@@ -53,16 +102,16 @@ Fill in `templates/step0_recon.md` → save as `papers/<track>/<PaperName>_Recon
 
 ---
 
-## Step 1: First Pass (triage)
-_To be designed after Step 0 has been tested on NVFlare._
+## Step 2: First Pass (triage)
+_To be designed after Steps 0-1 have been tested._
 
-## Step 2: Deep comprehension
+## Step 3: Deep comprehension
 _Not yet designed._
 
-## Step 3: Reproduce / reviewer mode
+## Step 4: Reproduce / reviewer mode
 _Not yet designed._
 
-## Step 4: Consolidate (notes, flashcards, writing, commit)
+## Step 5: Consolidate (notes, flashcards, writing, commit)
 _Not yet designed._
 
 ---
@@ -71,4 +120,5 @@ _Not yet designed._
 | Version | Date | Change | Why (what I learned from which paper) |
 |---|---|---|---|
 | v0.1 | 2026-11-26 | Added Step 0: Reconnaissance | Wanted context before reading NVFlare cold |
+| v0.3 | 2026-11-26 | Added **Step 0: Discovery** (topic/name → papers). Old Step 0 renumbered to Step 1 | **Found by me:** the process assumed I already had the PDF. Real research starts from a topic or a name. |
 | v0.2 | 2026-11-26 | Added 0.1 "venue detective" evidence ladder and the UNVERIFIED filename rule | **Found by me:** the NVFlare files had been named with an assumed venue instead of one derived from evidence. The process must work from zero knowledge. |

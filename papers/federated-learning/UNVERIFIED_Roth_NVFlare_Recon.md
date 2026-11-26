@@ -1,10 +1,10 @@
-# Step 0 Recon: NVFlare (arXiv 2210.13291)
+# Step 1 Recon: NVFlare (arXiv 2210.13291)
 **Date:** 2026-11-26 · **Time spent:** __ min (budget 15)
 
 ## 1. Purpose (write BEFORE using any tool)
 Why am I reading this? What do I want to be able to do afterwards?
 
-## 2. Version & venue (follow PROCESS.md 0.1, evidence ladder)
+## 2. Version & venue (follow PROCESS.md 1.1, evidence ladder)
 | # | Source | What I found (exact words) | Points to venue? |
 |---|---|---|---|
 | 1 | PDF page 1 | | |
