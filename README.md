@@ -33,6 +33,7 @@ _Source: the `Dependency` sheet in my reading tracker (Research_Reading_System.x
 ai-research-journey/
 ├── README.md              <- you are here: progress dashboard
 ├── PROCESS.md             <- MY reading process, versioned and improved paper by paper
+├── AI_TOOLKIT.md           <- which AI features I use, and when I earned them
 ├── METHODS.md             <- the researcher playbook (Ng, Karpathy, Keshav, Hamming, ...)
 ├── ROADMAP.md             <- 12-week Federated Learning plan
 ├── papers/
