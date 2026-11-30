@@ -11,7 +11,8 @@
 
 | # | Term / phrase | My guess (before any search) | Confidence (1-5) | Verified meaning (own words) | Source |
 |---|---|---|---|---|---|
-| 1.1 | NVIDIA FLARE | some framework used to simluate medical images federated leanring more or less like flower | 3 | | |
+| 1.1 | NVIDIA FLARE | some framework used to simluate medical images federated leanring more or less like flower | 3 | Application Runtime Environment is a domain-agnostic ,exchanges application-defined results independently controlled sites | https://github.com/NVIDIA/NVFlare and https://github.com/NVIDIA/NVFlare/blob/main/CITATION.cff points to   doi: "https://doi.org/10.48550/arXiv.2210.13291"
+  |
 | 1.2 | the single-host (pipeline) | one machine will be deploeyed that does work productively accurately | 3 | | |
 | 1.3 | nnU-Net v2 | a architecure based on Deep larning Unet where it uses skip connection and all | 4 | | |
 | 1.4 | *Whole sentence:* what is this project trying to do? | train liver lesion segamenation on 3 cros hospitals data and use nvidia Flare to optimised the model weights using different techniques | 5 | | |
