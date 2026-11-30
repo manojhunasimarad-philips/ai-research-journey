@@ -11,10 +11,10 @@
 
 | # | Term / phrase | My guess (before any search) | Confidence (1-5) | Verified meaning (own words) | Source |
 |---|---|---|---|---|---|
-| 1.1 | NVIDIA FLARE | | | | |
-| 1.2 | the single-host (pipeline) | | | | |
-| 1.3 | nnU-Net v2 | | | | |
-| 1.4 | *Whole sentence:* what is this project trying to do? | | | | |
+| 1.1 | NVIDIA FLARE | some framework used to simluate medical images federated leanring more or less like flower | 3 | | |
+| 1.2 | the single-host (pipeline) | one machine will be deploeyed that does work productively accurately | 3 | | |
+| 1.3 | nnU-Net v2 | a architecure based on Deep larning Unet where it uses skip connection and all | 4 | | |
+| 1.4 | *Whole sentence:* what is this project trying to do? | train liver lesion segamenation on 3 cros hospitals data and use nvidia Flare to optimised the model weights using different techniques | 5 | | |
 
 ---
 
